@@ -15,7 +15,7 @@ const menuAudio = document.getElementById("menuAudio");
 const gameAudio = document.getElementById("gameAudio");
 const overAudio = document.getElementById("overAudio");
 const character = new Image();
-character.src = "assets/character.jpg";
+character.src = "character.jpg";
 
 let state = "menu"; // menu, ready, playing, over
 let score = 0;
