@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi KiSON</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section id="menuScreen" class="screen menu-screen">
+      <img class="menu-art" src="assets/main-menu.jpg" alt="Game main menu" />
+      <h1>Ravi KiSON</h1>
+      <p class="tagline">Tap your way to glory!</p>
+      <button id="playButton" class="main-button">PLAY</button>
+      <p class="hint">Sound starts when you press PLAY</p>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen hidden">
+      <canvas id="gameCanvas" width="420" height="700" aria-label="Game area"></canvas>
+      <div class="hud">
+        <span id="scoreLabel">0</span>
+        <button id="muteButton" class="mute-button" aria-label="Mute sound">♫</button>
+      </div>
+      <div id="readyMessage" class="overlay-message">
+        <h2>GET READY!</h2>
+        <p>Tap / click / press SPACE to fly</p>
+      </div>
+    </section>
+
+    <section id="overScreen" class="screen over-screen hidden">
+      <img class="over-art" src="assets/game-over.jpg" alt="Game over" />
+      <h1>GAME OVER!</h1>
+      <p class="final-score">Your score: <strong id="finalScore">0</strong></p>
+      <button id="restartButton" class="main-button">PLAY AGAIN</button>
+      <button id="homeButton" class="secondary-button">MAIN MENU</button>
+    </section>
+  </main>
+
+  <audio id="menuAudio" src="assets/menu-audio.mp3" loop preload="auto"></audio>
+  <audio id="gameAudio" src="assets/game-audio.mp3" loop preload="auto"></audio>
+  <audio id="overAudio" src="assets/game-over-audio.mp3" preload="auto"></audio>
+  <script src="game.js"></script>
+</body>
+</html>
